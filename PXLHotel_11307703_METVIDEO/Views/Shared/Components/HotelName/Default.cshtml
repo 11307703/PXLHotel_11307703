@@ -1,0 +1,14 @@
+﻿@model IEnumerable<dynamic>
+
+@* Rode kaartstijl zoals in de screenshots; links zijn blokjes in het wit *@
+<div class="bg-danger text-light m-2 p-2">
+    @foreach (var h in Model)
+    {
+        <a class="text-light d-block m-1"
+           asp-controller="Hotels"
+           asp-action="Details"
+           asp-route-id="@h.HotelId">
+            @h.HotelName
+        </a>
+    }
+</div>

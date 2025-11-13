@@ -1,0 +1,52 @@
+﻿@model IEnumerable<Hotel>
+@{
+    ViewData["Title"] = "Home";
+}
+
+@* Losse knoppen links, elk met eigen marge (m-2 p-2) zoals in de screenshots *@
+<p>
+    <a class="btn btn-danger m-2 p-2" asp-action="Create">New hotel</a>
+</p>
+<p>
+    <a class="btn btn-danger m-2 p-2" asp-controller="HotelRooms" asp-action="Create">New hotelroom</a>
+</p>
+
+@* Tabel met randen en kolomtitels; dit is 1-op-1 het geraamte uit afbeelding 6 *@
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th scope="col">Hotel</th>
+            <th scope="col">HotelRoomName</th>
+            <th scope="col">HotelRoomNumber</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var h in Model)
+        {
+            @* Groepsrij: hotelnaam over 3 kolommen (zoals in de opgave) *@
+            <tr>
+                <td colspan="3"><strong>@h.HotelName</strong></td>
+            </tr>
+
+            @if (h.HotelRooms != null && h.HotelRooms.Any())
+            {
+                foreach (var r in h.HotelRooms.OrderBy(r => r.HotelRoomNumber))
+                {
+                    <tr>
+                        @* Lege eerste cel onder "Hotel" — dit houdt de kolomstructuur gelijk *@
+                        <td></td>
+                        <td>@r.HotelRoomName</td>
+                        <td>@r.HotelRoomNumber</td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td></td>
+                    <td colspan="2"><em>No rooms yet</em></td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

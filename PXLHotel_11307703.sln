@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PXLHotel_11307703", "PXLHotel_11307703\PXLHotel_11307703.csproj", "{8F2FE1F1-2580-44A5-B554-D0E63FD39FF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PXLHotel_11307703_METVIDEO", "PXLHotel_11307703_METVIDEO\PXLHotel_11307703_METVIDEO.csproj", "{A4C1B919-5660-4229-8836-E245D2D19D5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F2FE1F1-2580-44A5-B554-D0E63FD39FF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F2FE1F1-2580-44A5-B554-D0E63FD39FF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F2FE1F1-2580-44A5-B554-D0E63FD39FF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F2FE1F1-2580-44A5-B554-D0E63FD39FF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4C1B919-5660-4229-8836-E245D2D19D5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4C1B919-5660-4229-8836-E245D2D19D5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4C1B919-5660-4229-8836-E245D2D19D5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4C1B919-5660-4229-8836-E245D2D19D5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F05E6D2-A4F4-43ED-ADF2-9F87E1575721}
+	EndGlobalSection
+EndGlobal

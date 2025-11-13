@@ -1,0 +1,46 @@
+﻿@* Dit is het algemene paginasjabloon voor ALLE views. 
+   We zetten hier de rode headerbalk, de 9/3 grid en een eenvoudige footer. *@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PXL Hotel</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    @* --- HEADER --- *@
+    <header class="bg-danger text-light">
+        <div class="container-fluid py-2">
+            <h1 class="m-0 text-center">PXL Hotel</h1>
+        </div>
+    </header>
+
+    @* --- BODY: 9/3 --- *@
+    <main class="flex-fill">
+        <div class="container-fluid my-3 px-5">
+            <div class="row">
+                <div class="col-md-9 col-12">
+                    @RenderBody()
+                </div>
+                <div class="col-md-3 col-12">
+                    @await Component.InvokeAsync("HotelName")
+                </div>
+            </div>
+        </div>
+    </main>
+
+    @* --- FOOTER --- *@
+    <footer class="bg-danger text-light mt-auto">
+        <div class="container py-2 text-center">
+            © @DateTime.Now.Year – PXLHotel_YOURNUMBER
+            @* Opmerking: géén Register/Login/Logout links zoals gevraagd. *@
+        </div>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PXLHotel_11307703</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/PXLHotel_11307703.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="bg-danger text-dark p-2 text-center">
+        <span class="navbar-brand m-2">PXL Hotel</span>
+    </div>
+    <div class="d-flex flex-column align-items-start gap-2">
+        <a asp-action="Create" asp-controller="Hotel" class="btn btn-danger m-2 p-2">New Hotel</a>
+        <a class="btn btn-danger m-2 p-2">New hotelroom</a>
+    </div>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <footer class="border-top footer text-dark text-center bg-danger">
+        <div class="container gap-2">
+            PXLHotel_11307703
+            <a class="text-white text-decoration-none" asp-action="Index" asp-controller="Register">Register</a>
+            <a class="text-white text-decoration-none" asp-action="Index" asp-controller="Login">Login</a>
+            <a class="text-white text-decoration-none" asp-action="Index" asp-controller="Logout">Logout</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
